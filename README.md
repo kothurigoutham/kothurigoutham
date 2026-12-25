@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Hi, I'm Kothuri Goutham. Java Full Stack Developer" width="100%" />
+<img src="assets/banner.png" alt="Hi, I'm Kothuri Goutham. Java Full Stack Developer" width="100%" />
 
 <br/>
 
